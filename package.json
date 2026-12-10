@@ -1,0 +1,8 @@
+{
+  "name": "kamionka-royale-server",
+  "version": "1.0.0",
+  "description": "Serwer multiplayer do gry Kamionka Royale (WebSocket, bez zależności)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
